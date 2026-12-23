@@ -4,7 +4,7 @@ Predicts restaurant demand per hour:
 - **Regression**: number of incoming orders
 - **Classification**: Low / Normal / High demand (terciles of training-set orders)
 
-**Live app:** _add Streamlit link here_
+**Live app:** https://restaurant-demand-forecast.streamlit.app/
 
 ## Data
 Synthetic 2-year hourly dataset (Jan 2023 - Dec 2024, open 10:00-22:00) with hour/weekday/season effects, Indian public holidays, simulated weather, promotions and local events, with Poisson noise. It is NOT real restaurant data; use it as a template and retrain with real order logs.

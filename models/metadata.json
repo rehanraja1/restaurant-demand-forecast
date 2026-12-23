@@ -1,0 +1,70 @@
+{
+  "features": [
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "is_holiday",
+    "temperature",
+    "rain_mm",
+    "is_promo",
+    "is_event"
+  ],
+  "q_low": 12.0,
+  "q_high": 22.0,
+  "best_regressor": "HistGB",
+  "best_classifier": "HistGB",
+  "reg_metrics": {
+    "Linear": {
+      "MAE": 7.549,
+      "RMSE": 9.242,
+      "R2": 0.229
+    },
+    "RandomForest": {
+      "MAE": 3.669,
+      "RMSE": 4.856,
+      "R2": 0.787
+    },
+    "HistGB": {
+      "MAE": 3.52,
+      "RMSE": 4.643,
+      "R2": 0.805
+    }
+  },
+  "clf_metrics": {
+    "LogReg": {
+      "Accuracy": 0.509,
+      "F1_macro": 0.494
+    },
+    "RandomForest": {
+      "Accuracy": 0.745,
+      "F1_macro": 0.743
+    },
+    "HistGB": {
+      "Accuracy": 0.749,
+      "F1_macro": 0.745
+    }
+  },
+  "confusion_matrix": [
+    [
+      366,
+      59,
+      1
+    ],
+    [
+      79,
+      234,
+      56
+    ],
+    [
+      1,
+      98,
+      276
+    ]
+  ],
+  "labels": [
+    "Low",
+    "Normal",
+    "High"
+  ]
+}
